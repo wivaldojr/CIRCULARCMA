@@ -16,3 +16,4 @@
 { id: 16, nome: 'CEMITÉRIO PÚBLICO DE ANGICOS',	lat: -5.659601, lng:-36.603425 },
 { id: 17, nome: 'RES. CANAÃ (VOLTA)',  lat: -5.657239,  lng:-36.607572  }, 
 { id: 18, nome: 'UFERSA - CHEGADA',  lat: -5.654338, lng: -36.613658 },
+{ id: 19, nome: 'BANCO DO BRASIL - AG: 1445',  lat: -5.664229, lng: -36.600649 },
